@@ -1,0 +1,157 @@
+body {
+  background-color: #f4f7fb;
+  margin: 0;
+  padding: 0;
+}
+* {
+  box-sizing: border-box;
+}
+.clear-fix {
+  clear: both;
+}
+h2 {
+  color: #104075;
+}
+
+.container {
+  width: 80%;
+  margin: 15px auto;
+  padding: 15px;
+  background-color: white;
+  border-radius: 20px;
+}
+a {
+  color: #fffefe;
+
+  text-decoration: none;
+}
+
+.blue-bg {
+  background-color: #1b4a80;
+}
+
+.header .container {
+  text-align: center;
+}
+.header .container h1 {
+  color: white;
+}
+
+.header .container p {
+  color: #a8d0f7;
+  font-size: 18px;
+}
+
+.nav {
+  width: 30%;
+  margin: 0 auto;
+}
+.nav-item {
+  float: left;
+  width: 25%;
+  padding-right: 8px;
+}
+.nav-inner {
+  display: block;
+  border: 2px solid #496598;
+  border-radius: 20px;
+  background-color: #37578c;
+  padding: 4px;
+}
+
+.about-image {
+  width: 10%;
+  float: left;
+}
+.about-image img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  aspect-ratio: 1/1;
+  object-position: center top;
+  border: 3px solid #e8f4ff;
+}
+.about-text-float {
+  float: left;
+  width: 90%;
+  padding: 10px 15px;
+}
+
+.about-text-float span {
+  color: #3c73ae;
+}
+.about-text-float a {
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: #0b65ad;
+  padding: 10px;
+}
+.skill-card-outer {
+  float: left;
+  width: 25%;
+  padding: 10px;
+}
+.skill-card-inner {
+  padding: 15px;
+  background-color: #f4f9ff;
+  border: 2px solid #edf4fe;
+  border-radius: 5%;
+  box-shadow: 0 10px 25px #10417553;
+}
+.skill-card-inner h3 {
+  color: #0e67ad;
+}
+.experience-card {
+  background-color: #f8fafc;
+  padding: 18px;
+  border-radius: 10px;
+  border-left: 5px solid #0b65ad;
+  margin-bottom: 10px;
+}
+
+.job-image {
+  float: left;
+  width: 10%;
+  border: 1px solid #dceafe;
+  border-radius: 15px;
+  padding: 10px;
+}
+.job-image img {
+  width: 100%;
+}
+.job-info {
+  float: left;
+  width: 90%;
+  padding-left: 10px;
+}
+.job-info span {
+  margin-bottom: 10px;
+  display: block;
+}
+.company-name {
+  color: #0b65ad;
+}
+#contact-section h2,
+#contact-section p {
+  color: white;
+}
+
+.link-btn {
+  float: left;
+  margin: 5px;
+  padding: 8px;
+  border: 2px solid #496598;
+  border-radius: 6px;
+  background-color: #37578c;
+}
+.footer-bg {
+  background-color: #0a1c38;
+}
+
+.footer-section p {
+  text-align: center;
+  color: white;
+}
+.footer-section span {
+  color: #67aef7;
+}
