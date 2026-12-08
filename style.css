@@ -12,6 +12,10 @@ body {
 h2 {
   color: #104075;
 }
+a,
+span {
+  display: inline-block;
+}
 
 .container {
   width: 80%;
@@ -22,7 +26,6 @@ h2 {
 }
 a {
   color: #fffefe;
-
   text-decoration: none;
 }
 
@@ -42,23 +45,24 @@ a {
   font-size: 18px;
 }
 
+/* ---------- Nav ---------- */
 .nav {
-  width: 30%;
+  width: 35%;
   margin: 0 auto;
 }
 .nav-item {
   float: left;
   width: 25%;
-  padding-right: 8px;
+  padding-left: 5px;
 }
-.nav-inner {
-  display: block;
+.nav-inner a {
+  width: 100%;
   border: 2px solid #496598;
   border-radius: 20px;
   background-color: #37578c;
-  padding: 4px;
 }
 
+/* ---------- About ---------- */
 .about-image {
   width: 10%;
   float: left;
@@ -86,6 +90,8 @@ a {
   background-color: #0b65ad;
   padding: 10px;
 }
+
+/* ---------- Skills ---------- */
 .skill-card-outer {
   float: left;
   width: 25%;
@@ -101,6 +107,8 @@ a {
 .skill-card-inner h3 {
   color: #0e67ad;
 }
+
+/* ---------- Experience ---------- */
 .experience-card {
   background-color: #f8fafc;
   padding: 18px;
@@ -131,6 +139,8 @@ a {
 .company-name {
   color: #0b65ad;
 }
+
+/* ---------- Contact ---------- */
 #contact-section h2,
 #contact-section p {
   color: white;
@@ -144,6 +154,8 @@ a {
   border-radius: 6px;
   background-color: #37578c;
 }
+
+/* ---------- Footer ---------- */
 .footer-bg {
   background-color: #0a1c38;
 }
